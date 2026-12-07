@@ -1,0 +1,58 @@
+hackweek2026:
+  title: Network Reachability
+  nav:
+    graph: Network Reachability
+
+  intro: >-
+    Network rules decide which workloads are allowed to talk to each other. Both sides have to
+    agree: if one is allowed to send but the other is not set up to accept, the connection fails
+    with no error at all. This page shows what your rules actually allow.
+
+  header:
+    namespace: Namespace
+    showBlocked: Show blocked connections
+    summary: '{count} workloads, {policies} rules'
+
+  empty:
+    noNamespace: Pick a namespace to see what can talk to what.
+    noWorkloads: Nothing is running in this namespace yet.
+    noPermission: You do not have permission to view workloads or network rules in this cluster.
+
+  graph:
+    legend:
+      allowed: Traffic flows
+      asymmetric: Fails silently
+      blocked: Blocked
+      covered: Covered by rules
+      uncovered: No rules apply
+
+  status:
+    allowed: Traffic flows
+    asymmetric: Fails silently
+    blocked: Blocked
+
+  panel:
+    placeholder: Pick a workload to see what it can talk to.
+    selectedBy: Rules that apply to this
+    selectedByNone: No rule mentions this workload, so nothing restricts it.
+    isolation: Traffic restrictions
+    ingressRestricted: Only what the rules allow can reach it
+    ingressOpen: Anything can reach it
+    egressRestricted: It can only send where the rules allow
+    egressOpen: It can send anywhere
+    outbound: Can talk to
+    inbound: Can be reached by
+    none: Nothing
+
+    sending: Sending
+    accepting: Accepting
+    allowedBy: 'allowed by'
+    blockedBy: 'blocked by'
+    whatToDo: What to do
+    unrestricted: nothing restricts this side
+    noRule: no rule allows this
+
+  findings:
+    title: What to look at
+    more: '+{count} more'
+    none: Nothing looks wrong in this namespace.
